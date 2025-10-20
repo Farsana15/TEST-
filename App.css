@@ -1,0 +1,87 @@
+.upper{
+  display: flex;
+  align-items: center;
+  text-align: center ;
+  align-content: space-around;
+  height: 120px;
+  background-color:rgb(8, 19, 53);
+}
+.fit{
+  color: #b7c40e;
+  padding:0px;
+  size:30px;
+  height: 50px;
+  width: 100px;
+  margin-top: 20px;
+  margin-left: 15px;
+  margin-right: 100px;
+}
+.on{
+  margin-left: 11.5px;
+  margin-right: 100px;
+  color: white;
+}
+.one{
+  padding: 50px;
+  size: 50px;
+  margin-left: 10px;
+  margin-right: 10px;
+  color: white;
+}
+.two{
+  border-radius: 30%;
+  size: 30px;
+  background-color: rgb(184, 198, 26);
+  margin-right: 20px;
+  margin-left: 20px;
+  width: 100px;
+  height: 50px;
+}
+.but{
+  background-color: yellow;
+  border-radius: 15%;
+  border-width: 0%;
+  width: 100px;
+  height: 25px;
+}
+.sp{
+  display: flex;
+  padding: 50px;
+}
+.co{
+  margin: 20px;
+  text-align: center ;
+  width:400px;
+}
+.ex{
+  background-color: rgb(14, 14, 54);
+  color: #ffffff;
+  width: 150px;
+  height: 50px;
+  border-radius: 20%;
+  size: 60px;
+}
+.hq{
+  margin-left: 100px;
+}
+.fr{
+  height: 50px;
+  width: 200px;
+  border: 2px;
+  padding: 25px;
+  padding-right: 400px;
+  padding-left: 100px;
+}
+.fn{
+  display: flex;
+  padding-right: 100px;
+}
+.pn{
+  display: flex;
+  padding-right: 100px;
+}
+.last{
+  background-color:rgb(8, 19, 53);
+  height: 3px;
+  width: 2500px;
+}
